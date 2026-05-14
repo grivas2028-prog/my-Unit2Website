@@ -1,0 +1,55 @@
+body {
+  background-color: papayawhip;
+  font-family: fantasy
+}
+p {
+  color: black;
+  font-size: 17px;
+}
+h1 {
+  color: hotpink;
+  text-align: center;
+  font-weight: bold;
+}
+h2 {
+  color: darkblue;
+}
+.highlight {
+  color: maroon;
+  font-weight: bold
+}
+.navbar {
+  background-color: bisque;
+  padding: 2px;
+  text-align: center;
+}
+.navbar a {
+  color: maroon;
+  margin: 10px;
+  text-decoration: underline;
+  font-weight: bold;
+}
+.navbar a:hover {
+  color: black;
+}
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.text {
+  max-width: 60%
+}
+img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 15px;
+  }
+.image-row {
+  display: flex;
+  align-items: flex-start;
+}
+.image-row img {
+  width: 200px;
+  border-radius: 15px;
+}
